@@ -49,15 +49,15 @@ class PinGenerator(PasswordGenerator):
 
 
 
-# p1 = PinGenerator(19)
+# p1 = PinGenerator(9999999)
 # u1 = p1.generate()
 # print(u1)
 #
-# r1 = RandomGenerator(856000, True, True)
+# r1 = RandomGenerator(10, True, True)
 # u2 = r1.generate()
 # print(u2)
 
-m1 = MemorableGenerator(5)
+m1 = MemorableGenerator(22)
 u3 = m1.generate()
 print(u3)
 
